@@ -1,0 +1,311 @@
+[
+  {
+    "id": "p-js-01",
+    "title": "JavaScript Essentials - From Zero to Hero",
+    "category": "Programming",
+    "subcategory": "JavaScript",
+    "price": 0,
+    "rating": 4.7,
+    "duration": "6h",
+    "description": "Core JavaScript concepts: variables, functions, DOM, fetch, ES6+ features.",
+    "image": "https://i.ytimg.com/vi/UpDLs1sn7g4/hqdefault.jpg",
+    "lessons": [
+      {
+        "id": "p-js-01-l1",
+        "title": "Intro to JavaScript & Dev Tools",
+        "videoId": "W6NZfCO5SIk",
+        "quiz": [
+          {
+            "q": "Which keyword declares a block-scoped variable?",
+            "options": ["var", "let", "function", "const?"],
+            "answer": 1
+          }
+        ]
+      },
+      {
+        "id": "p-js-01-l2",
+        "title": "Functions and Arrow Functions",
+        "videoId": "PkZNo7MFNFg",
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "p-js-02",
+    "title": "Modern JavaScript: ES6+ Features",
+    "category": "Programming",
+    "subcategory": "JavaScript",
+    "price": 9.99,
+    "rating": 4.6,
+    "duration": "4h",
+    "description": "Let, const, template literals, destructuring, async/await, modules.",
+    "image": "https://i.ytimg.com/vi/NCwa_xi0Uuc/hqdefault.jpg",
+    "lessons": [
+      {
+        "id": "p-js-02-l1",
+        "title": "Destructuring & Rest/Spread",
+        "videoId": "0B8w2Q2C3y0",
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "p-java-01",
+    "title": "Java Programming - Beginner to Intermediate",
+    "category": "Programming",
+    "subcategory": "Java",
+    "price": 14.99,
+    "rating": 4.5,
+    "duration": "8h",
+    "description": "OOP in Java, collections, exceptions, input/output, and small projects.",
+    "image": "https://i.ytimg.com/vi/grEKMHGYyns/hqdefault.jpg",
+    "lessons": [
+      {
+        "id": "p-java-01-l1",
+        "title": "Java & OOP Basics",
+        "videoId": "Hl-zzrqQoSE",
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "p-py-01",
+    "title": "Python Fundamentals",
+    "category": "Programming",
+    "subcategory": "Python",
+    "price": 0,
+    "rating": 4.8,
+    "duration": "7h",
+    "description": "Python syntax, data structures, file IO, functions, and basic scripting.",
+    "image": "https://i.ytimg.com/vi/rfscVS0vtbw/hqdefault.jpg",
+    "lessons": [
+      {
+        "id": "p-py-01-l1",
+        "title": "Python Intro and Data Types",
+        "videoId": "kqtD5dpn9C8",
+        "quiz": [
+          {
+            "q": "Which of these is a mutable type?",
+            "options": ["tuple", "string", "list", "int"],
+            "answer": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p-php-01",
+    "title": "PHP for Beginners",
+    "category": "Programming",
+    "subcategory": "PHP",
+    "price": 5.99,
+    "rating": 4.2,
+    "duration": "5h",
+    "description": "Server-side basics with PHP: forms, sessions, and MySQL integration.",
+    "image": "https://i.ytimg.com/vi/OK_JCtrrv-c/hqdefault.jpg",
+    "lessons": [
+      {
+        "id": "p-php-01-l1",
+        "title": "PHP Syntax & Forms",
+        "videoId": "TzB5bXJXGqA",
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "p-sql-01",
+    "title": "SQL Crash Course",
+    "category": "Programming",
+    "subcategory": "SQL",
+    "price": 0,
+    "rating": 4.4,
+    "duration": "3h",
+    "description": "SQL basics: SELECT, JOIN, GROUP BY, and DB design fundamentals.",
+    "image": "https://i.ytimg.com/vi/9Pzj7Aj25lw/hqdefault.jpg",
+    "lessons": [
+      {
+        "id": "p-sql-01-l1",
+        "title": "Basic Queries & Joins",
+        "videoId": "7S_tz1z_5bA",
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "cw-01",
+    "title": "Content Writing: Basics to Persuasive Copy",
+    "category": "Content Writing",
+    "subcategory": "Content Writing",
+    "price": 0,
+    "rating": 4.6,
+    "duration": "3.5h",
+    "description": "Write engaging blog posts, SEO basics, headlines, and calls-to-action.",
+    "image": "https://i.ytimg.com/vi/1g53kFf0cXo/hqdefault.jpg",
+    "lessons": [
+      {
+        "id": "cw-01-l1",
+        "title": "Headline & Hook Writing",
+        "videoId": "m4aV9wYJ2iA",
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "ux-01",
+    "title": "UX/UI Design Fundamentals",
+    "category": "Design",
+    "subcategory": "UX/UI",
+    "price": 12.99,
+    "rating": 4.7,
+    "duration": "6h",
+    "description": "Design thinking, wireframes, prototyping, and UI patterns.",
+    "image": "https://i.ytimg.com/vi/3a7r6h6o3OQ/hqdefault.jpg",
+    "lessons": [
+      {
+        "id": "ux-01-l1",
+        "title": "Design Thinking Overview",
+        "videoId": "1jQWQcrWyF0",
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "sd-01",
+    "title": "Software Development Practices",
+    "category": "Software Development",
+    "subcategory": "General",
+    "price": 0,
+    "rating": 4.3,
+    "duration": "4h",
+    "description": "Git basics, CI/CD concepts, testing, and code reviews.",
+    "image": "https://i.ytimg.com/vi/8Z1qY6XGq4Q/hqdefault.jpg",
+    "lessons": [
+      {
+        "id": "sd-01-l1",
+        "title": "Git & Workflow",
+        "videoId": "8JJ101D3knE",
+        "quiz": []
+      }
+    ]
+  },
+  {
+    "id": "p-js-03",
+    "title": "Frontend Essentials: HTML & CSS for Developers",
+    "category": "Programming",
+    "subcategory": "HTML/CSS",
+    "price": 0,
+    "rating": 4.5,
+    "duration": "5h",
+    "description": "Responsive HTML/CSS, layout, Flexbox, Grid, and accessibility basics.",
+    "image": "https://i.ytimg.com/vi/UB1O30fR-EE/hqdefault.jpg",
+    "lessons": []
+  },
+  {
+    "id": "p-js-04",
+    "title": "React Basics - Build Reusable UIs",
+    "category": "Programming",
+    "subcategory": "JavaScript",
+    "price": 19.99,
+    "rating": 4.6,
+    "duration": "7h",
+    "description": "Components, props, state, hooks, and basic project structure.",
+    "image": "https://i.ytimg.com/vi/dGcsHMXbSOA/hqdefault.jpg",
+    "lessons": []
+  },
+  {
+    "id": "p-java-02",
+    "title": "Spring Boot Quickstart",
+    "category": "Programming",
+    "subcategory": "Java",
+    "price": 24.99,
+    "rating": 4.4,
+    "duration": "8h",
+    "description": "Build REST APIs, dependency injection, and persistence with Spring Boot.",
+    "image": "https://i.ytimg.com/vi/35lXWvCuM8o/hqdefault.jpg",
+    "lessons": []
+  },
+  {
+    "id": "p-py-02",
+    "title": "Python for Data Analysis",
+    "category": "Programming",
+    "subcategory": "Python",
+    "price": 29.99,
+    "rating": 4.8,
+    "duration": "10h",
+    "description": "NumPy, Pandas, visualization, and practical data tasks.",
+    "image": "https://i.ytimg.com/vi/xxFYro8QuXA/hqdefault.jpg",
+    "lessons": []
+  },
+  {
+    "id": "p-php-02",
+    "title": "Laravel Fundamentals",
+    "category": "Programming",
+    "subcategory": "PHP",
+    "price": 19.99,
+    "rating": 4.5,
+    "duration": "9h",
+    "description": "Laravel routing, controllers, Eloquent ORM, and basic auth.",
+    "image": "https://i.ytimg.com/vi/ImtZ5yENzgE/hqdefault.jpg",
+    "lessons": []
+  },
+  {
+    "id": "cw-02",
+    "title": "SEO Writing for the Web",
+    "category": "Content Writing",
+    "subcategory": "Content Writing",
+    "price": 7.99,
+    "rating": 4.7,
+    "duration": "3h",
+    "description": "On-page SEO, keyword research, and content structure.",
+    "image": "https://i.ytimg.com/vi/3Yy8Ibi4j68/hqdefault.jpg",
+    "lessons": []
+  },
+  {
+    "id": "ux-02",
+    "title": "Figma Crash Course",
+    "category": "Design",
+    "subcategory": "UX/UI",
+    "price": 0,
+    "rating": 4.6,
+    "duration": "4h",
+    "description": "Designing and prototyping in Figma with practical exercises.",
+    "image": "https://i.ytimg.com/vi/0R7tFq2wqzo/hqdefault.jpg",
+    "lessons": []
+  },
+  {
+    "id": "sd-02",
+    "title": "Testing & QA Basics",
+    "category": "Software Development",
+    "subcategory": "General",
+    "price": 3.99,
+    "rating": 4.1,
+    "duration": "2.5h",
+    "description": "Unit testing, integration tests, and test-driven development intro.",
+    "image": "https://i.ytimg.com/vi/9J3b6x7g4aE/hqdefault.jpg",
+    "lessons": []
+  },
+  {
+    "id": "p-sql-02",
+    "title": "Advanced SQL & Performance",
+    "category": "Programming",
+    "subcategory": "SQL",
+    "price": 14.99,
+    "rating": 4.5,
+    "duration": "6h",
+    "description": "Indexes, query plans, optimization techniques, and transactions.",
+    "image": "https://i.ytimg.com/vi/4Kkm2Qy0l8s/hqdefault.jpg",
+    "lessons": []
+  },
+  {
+    "id": "p-js-05",
+    "title": "Fullstack Mini Project: Build a ToDo App",
+    "category": "Programming",
+    "subcategory": "JavaScript",
+    "price": 0,
+    "rating": 4.9,
+    "duration": "5h",
+    "description": "Practical project combining frontend and a simulated backend (localStorage).",
+    "image": "https://i.ytimg.com/vi/1wZw7rvGZsU/hqdefault.jpg",
+    "lessons": []
+  }
+]
